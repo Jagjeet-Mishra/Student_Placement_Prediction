@@ -1,1 +1,2 @@
-# Student_Placement_Prediction
+# AI_TRAINNING_CGU
+done for ai_trainning 
